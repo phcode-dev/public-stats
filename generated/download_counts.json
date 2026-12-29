@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-29T05:08:57.394Z",
-  "totalDownloads": 1785854,
+  "timestamp": "2026-12-29T06:09:08.994Z",
+  "totalDownloads": 1785908,
   "totalDownloadRatePerMinute": 1,
-  "installerDownloads": 1239032,
-  "updateDownloads": 546822,
+  "installerDownloads": 1239066,
+  "updateDownloads": 546842,
   "downloadProofLink": "https://github.com/phcode-dev/public-stats"
 }
